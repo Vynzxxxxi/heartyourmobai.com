@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Genres | Heart Your Mobai</title>
+  <meta name="description" content="Genres - browse movies by genre.">
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+  <a class="visually-hidden-focusable position-absolute p-2 bg-white" href="#main">Skip to content</a>
+<nav class="navbar navbar-expand-lg sticky-top hym-navbar" aria-label="Main navigation">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="index.html">&hearts; Heart Your Mobai</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav ms-auto gap-lg-1">
+<li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+<li class="nav-item"><a class="nav-link active" aria-current="page" href="genres.html">Genres</a></li>
+<li class="nav-item"><a class="nav-link" href="moods.html">Moods</a></li>
+<li class="nav-item"><a class="nav-link" href="decide.html">Help Me Decide</a></li>
+<li class="nav-item"><a class="nav-link" href="mylist.html">My List <span class="badge rounded-pill text-bg-primary d-none" id="listCount">0</span></a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<main id="main">
+<div class="container py-4">
+  <div class="page-head">
+    <h1 class="h2">Browse by Genre</h1>
+    <p class="text-muted mb-0">Search by title or year, or pick a genre to narrow the list.</p>
+  </div>
+  <div class="row g-2 align-items-center mb-2">
+    <div class="col-md-5">
+      <label for="movieSearch" class="visually-hidden">Search movies</label>
+      <input type="search" id="movieSearch" class="form-control" placeholder="Search by title, genre or year..." autocomplete="off">
+    </div>
+    <div class="col-md-7">
+      <div id="genreFilters" class="d-flex flex-wrap gap-2" role="group" aria-label="Filter by genre">
+        <button type="button" class="btn btn-sm btn-outline-heart filter-btn active" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" class="btn btn-sm btn-outline-heart filter-btn" data-filter="action" aria-pressed="false">Action</button>
+        <button type="button" class="btn btn-sm btn-outline-heart filter-btn" data-filter="comedy" aria-pressed="false">Comedy</button>
+        <button type="button" class="btn btn-sm btn-outline-heart filter-btn" data-filter="romance" aria-pressed="false">Romance</button>
+        <button type="button" class="btn btn-sm btn-outline-heart filter-btn" data-filter="horror" aria-pressed="false">Horror</button>
+        <button type="button" class="btn btn-sm btn-outline-heart filter-btn" data-filter="drama" aria-pressed="false">Drama</button>
+      </div>
+    </div>
+  </div>
+  <p id="resultCount" class="small text-muted" aria-live="polite"></p>
+  <div id="noResults" class="alert alert-warning d-none" role="alert">
+    No movies match your search. <button type="button" class="btn btn-sm btn-heart ms-2" id="clearFilters">Clear filters</button>
+  </div>
+  <section class="genre-section mb-4" id="sec-action" aria-labelledby="h-action">
+    <h2 class="section-title" id="h-action">Action</h2>
+    <div class="row row-cols-2 row-cols-md-3 row-cols-lg-4 g-3">
+      <div class="col movie-col" data-title="the dark knight" data-genre="action" data-year="2008">
+        <article class="card h-100 movie-card shadow-sm">
+          <a href="movie-the-dark-knight.html" class="ratio ratio-2x3"><img src="images/the-dark-knight.jpg" class="card-img-top" alt="Poster of The Dark Knight" loading="lazy"></a>
+          <div class="card-body d-flex flex-column">
+            <h3 class="card-title h6 mb-1"><a href="movie-the-dark-knight.html">The Dark Knight</a></h3>
+            <p class="small text-muted mb-2">2008 | Action</p>
+            <span class="badge rating-badge align-self-start mb-2">&#9733; 9.0/10</span>
+            <p class="small mb-0 clamp-3">Batman faces the Joker, a criminal mastermind who pushes Gotham City into chaos and tests the hero&#x27;s limits.</p>
+          </div>
+          <div class="card-footer bg-white border-0 pt-0 pb-3 card-actions">
+            <div class="d-flex gap-2 mb-2">
+              <a class="btn btn-heart btn-sm flex-fill" href="movie-the-dark-knight.html">Details</a>
+              <button type="button" class="btn btn-outline-heart btn-sm flex-fill btn-quick text-nowrap" data-slug="the-dark-knight">Preview</button>
+            </div>
+            <div class="d-flex gap-2">
+              <button type="button" class="btn btn-outline-heart btn-sm flex-fill toggle-fav text-nowrap" data-slug="the-dark-knight" aria-label="Favorite" aria-pressed="false">&hearts;<span class="d-none d-sm-inline"> Favorite</span></button>
+              <button type="button" class="btn btn-outline-heart btn-sm flex-fill toggle-watched text-nowrap" data-slug="the-dark-knight" aria-label="Watched" aria-pressed="false">&#10003;<span class="d-none d-sm-inline"> Watched</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="col movie-col" data-title="mad max: fury road" data-genre="action" data-year="2015">
+        <article class="card h-100 movie-card shadow-sm">
+          <a href="movie-mad-max-fury-road.html" class="ratio ratio-2x3"><img src="images/mad-max-fury-road.jpg" class="card-img-top" alt="Poster of Mad Max: Fury Road" loading="lazy"></a>
+          <div class="card-body d-flex flex-column">
+            <h3 class="card-title h6 mb-1"><a href="movie-mad-max-fury-road.html">Mad Max: Fury Road</a></h3>
+            <p class="small text-muted mb-2">2015 | Action</p>
+            <span class="badge rating-badge align-self-start mb-2">&#9733; 8.1/10</span>
+            <p class="small mb-0 clamp-3">In a desert wasteland, a drifter teams up with a rebel warrior named Furiosa in a high-speed escape from a tyrannical warlord.</p>
+          </div>
+          <div class="card-footer bg-white border-0 pt-0 pb-3 card-actions">
+            <div class="d-flex gap-2 mb-2">
+              <a class="btn btn-heart btn-sm flex-fill" href="movie-mad-max-fury-road.html">Details</a>
+              <button type="button" class="btn btn-outline-heart btn-sm flex-fill btn-quick text-nowrap" data-slug="mad-max-fury-road">Preview</button>
+            </div>
+            <div class="d-flex gap-2">
+              <button type="button" class="btn btn-outline-heart btn-sm flex-fill toggle-fav text-nowrap" data-slug="mad-max-fury-road" aria-label="Favorite" aria-pressed="false">&hearts;<span class="d-none d-sm-inline"> Favorite</span></button>
+              <button type="button" class="btn btn-outline-heart btn-sm flex-fill toggle-watched text-nowrap" data-slug="mad-max-fury-road" aria-label="Watched" aria-pressed="false">&#10003;<span class="d-none d-sm-inline"> Watched</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+  <section class="genre-section mb-4" id="sec-comedy" aria-labelledby="h-comedy">
+    <h2 class="section-title" id="h-comedy">Comedy</h2>
+    <div class="row row-cols-2 row-cols-md-3 row-cols-lg-4 g-3">
+      <div class="col movie-col" data-title="superbad" data-genre="comedy" data-year="2007">
+        <article class="card h-100 movie-card shadow-sm">
+          <a href="movie-superbad.html" class="ratio ratio-2x3"><img src="images/superbad.jpg" class="card-img-top" alt="Poster of Superbad" loading="lazy"></a>
+          <div class="card-body d-flex flex-column">
+            <h3 class="card-title h6 mb-1"><a href="movie-superbad.html">Superbad</a></h3>
+            <p class="small text-muted mb-2">2007 | Comedy</p>
+            <span class="badge rating-badge align-self-start mb-2">&#9733; 7.6/10</span>
+            <p class="small mb-0 clamp-3">Two high school friends try to get alcohol for a party before graduation, which leads to one very chaotic night.</p>
+          </div>
+          <div class="card-footer bg-white border-0 pt-0 pb-3 card-actions">
+            <div class="d-flex gap-2 mb-2">
+              <a class="btn btn-heart btn-sm flex-fill" href="movie-superbad.html">Details</a>
+              <button type="button" class="btn btn-outline-heart btn-sm flex-fill btn-quick text-nowrap" data-slug="superbad">Preview</button>
+            </div>
+            <div class="d-flex gap-2">
+              <button type="button" class="btn btn-outline-heart btn-sm flex-fill toggle-fav text-nowrap" data-slug="superbad" aria-label="Favorite" aria-pressed="false">&hearts;<span class="d-none d-sm-inline"> Favorite</span></button>
+              <button type="button" class="btn btn-outline-heart btn-sm flex-fill toggle-watched text-nowrap" data-slug="superbad" aria-label="Watched" aria-pressed="false">&#10003;<span class="d-none d-sm-inline"> Watched</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="col movie-col" data-title="the last black scanner" data-genre="comedy" data-year="2026">
+        <article class="card h-100 movie-card shadow-sm">
+          <a href="movie-the-last-black-scanner.html" class="ratio ratio-2x3"><img src="images/the-last-black-scanner.jpg" class="card-img-top" alt="Poster of The Last Black Scanner" loading="lazy"></a>
+          <div class="card-body d-flex flex-column">
+            <h3 class="card-title h6 mb-1"><a href="movie-the-last-black-scanner.html">The Last Black Scanner</a></h3>
+            <p class="small text-muted mb-2">2026 | Comedy</p>
+            <span class="badge rating-badge align-self-start mb-2">&#9733; 10/10</span>
+            <p class="small mb-0 clamp-3">A legendary man who can talk to the scanner scans everything and understands nothing.</p>
+          </div>
+          <div class="card-footer bg-white border-0 pt-0 pb-3 card-actions">
+            <div class="d-flex gap-2 mb-2">
+              <a class="btn btn-heart btn-sm flex-fill" href="movie-the-last-black-scanner.html">Details</a>
+              <button type="button" class="btn btn-outline-heart btn-sm flex-fill btn-quick text-nowrap" data-slug="the-last-black-scanner">Preview</button>
+            </div>
+            <div class="d-flex gap-2">
+              <button type="button" class="btn btn-outline-heart btn-sm flex-fill toggle-fav text-nowrap" data-slug="the-last-black-scanner" aria-label="Favorite" aria-pressed="false">&hearts;<span class="d-none d-sm-inline"> Favorite</span></button>
+              <button type="button" class="btn btn-outline-heart btn-sm flex-fill toggle-watched text-nowrap" data-slug="the-last-black-scanner" aria-label="Watched" aria-pressed="false">&#10003;<span class="d-none d-sm-inline"> Watched</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+  <section class="genre-section mb-4" id="sec-romance" aria-labelledby="h-romance">
+    <h2 class="section-title" id="h-romance">Romance</h2>
+    <div class="row row-cols-2 row-cols-md-3 row-cols-lg-4 g-3">
+      <div class="col movie-col" data-title="the notebook" data-genre="romance" data-year="2004">
+        <article class="card h-100 movie-card shadow-sm">
+          <a href="movie-the-notebook.html" class="ratio ratio-2x3"><img src="images/the-notebook.jpg" class="card-img-top" alt="Poster of The Notebook" loading="lazy"></a>
+          <div class="card-body d-flex flex-column">
+            <h3 class="card-title h6 mb-1"><a href="movie-the-notebook.html">The Notebook</a></h3>
+            <p class="small text-muted mb-2">2004 | Romance</p>
+            <span class="badge rating-badge align-self-start mb-2">&#9733; 7.8/10</span>
+            <p class="small mb-0 clamp-3">A man reads a love story to a woman with memory loss, retelling a romance that began decades earlier.</p>
+          </div>
+          <div class="card-footer bg-white border-0 pt-0 pb-3 card-actions">
+            <div class="d-flex gap-2 mb-2">
+              <a class="btn btn-heart btn-sm flex-fill" href="movie-the-notebook.html">Details</a>
+              <button type="button" class="btn btn-outline-heart btn-sm flex-fill btn-quick text-nowrap" data-slug="the-notebook">Preview</button>
+            </div>
+            <div class="d-flex gap-2">
+              <button type="button" class="btn btn-outline-heart btn-sm flex-fill toggle-fav text-nowrap" data-slug="the-notebook" aria-label="Favorite" aria-pressed="false">&hearts;<span class="d-none d-sm-inline"> Favorite</span></button>
+              <button type="button" class="btn btn-outline-heart btn-sm flex-fill toggle-watched text-nowrap" data-slug="the-notebook" aria-label="Watched" aria-pressed="false">&#10003;<span class="d-none d-sm-inline"> Watched</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="col movie-col" data-title="la la land" data-genre="romance" data-year="2016">
+        <article class="card h-100 movie-card shadow-sm">
+          <a href="movie-la-la-land.html" class="ratio ratio-2x3"><img src="images/la-la-land.jpg" class="card-img-top" alt="Poster of La La Land" loading="lazy"></a>
+          <div class="card-body d-flex flex-column">
+            <h3 class="card-title h6 mb-1"><a href="movie-la-la-land.html">La La Land</a></h3>
+            <p class="small text-muted mb-2">2016 | Romance</p>
+            <span class="badge rating-badge align-self-start mb-2">&#9733; 8.0/10</span>
+            <p class="small mb-0 clamp-3">An aspiring actress and a jazz musician fall in love in Los Angeles while chasing their dreams.</p>
+          </div>
+          <div class="card-footer bg-white border-0 pt-0 pb-3 card-actions">
+            <div class="d-flex gap-2 mb-2">
+              <a class="btn btn-heart btn-sm flex-fill" href="movie-la-la-land.html">Details</a>
+              <button type="button" class="btn btn-outline-heart btn-sm flex-fill btn-quick text-nowrap" data-slug="la-la-land">Preview</button>
+            </div>
+            <div class="d-flex gap-2">
+              <button type="button" class="btn btn-outline-heart btn-sm flex-fill toggle-fav text-nowrap" data-slug="la-la-land" aria-label="Favorite" aria-pressed="false">&hearts;<span class="d-none d-sm-inline"> Favorite</span></button>
+              <button type="button" class="btn btn-outline-heart btn-sm flex-fill toggle-watched text-nowrap" data-slug="la-la-land" aria-label="Watched" aria-pressed="false">&#10003;<span class="d-none d-sm-inline"> Watched</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+  <section class="genre-section mb-4" id="sec-horror" aria-labelledby="h-horror">
+    <h2 class="section-title" id="h-horror">Horror</h2>
+    <div class="row row-cols-2 row-cols-md-3 row-cols-lg-4 g-3">
+      <div class="col movie-col" data-title="get out" data-genre="horror" data-year="2017">
+        <article class="card h-100 movie-card shadow-sm">
+          <a href="movie-get-out.html" class="ratio ratio-2x3"><img src="images/get-out.jpg" class="card-img-top" alt="Poster of Get Out" loading="lazy"></a>
+          <div class="card-body d-flex flex-column">
+            <h3 class="card-title h6 mb-1"><a href="movie-get-out.html">Get Out</a></h3>
+            <p class="small text-muted mb-2">2017 | Horror</p>
+            <span class="badge rating-badge align-self-start mb-2">&#9733; 7.7/10</span>
+            <p class="small mb-0 clamp-3">A young photographer visits his girlfriend&#x27;s family estate and slowly uncovers a disturbing secret.</p>
+          </div>
+          <div class="card-footer bg-white border-0 pt-0 pb-3 card-actions">
+            <div class="d-flex gap-2 mb-2">
+              <a class="btn btn-heart btn-sm flex-fill" href="movie-get-out.html">Details</a>
+              <button type="button" class="btn btn-outline-heart btn-sm flex-fill btn-quick text-nowrap" data-slug="get-out">Preview</button>
+            </div>
+            <div class="d-flex gap-2">
+              <button type="button" class="btn btn-outline-heart btn-sm flex-fill toggle-fav text-nowrap" data-slug="get-out" aria-label="Favorite" aria-pressed="false">&hearts;<span class="d-none d-sm-inline"> Favorite</span></button>
+              <button type="button" class="btn btn-outline-heart btn-sm flex-fill toggle-watched text-nowrap" data-slug="get-out" aria-label="Watched" aria-pressed="false">&#10003;<span class="d-none d-sm-inline"> Watched</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="col movie-col" data-title="a quiet place" data-genre="horror" data-year="2018">
+        <article class="card h-100 movie-card shadow-sm">
+          <a href="movie-a-quiet-place.html" class="ratio ratio-2x3"><img src="images/a-quiet-place.jpg" class="card-img-top" alt="Poster of A Quiet Place" loading="lazy"></a>
+          <div class="card-body d-flex flex-column">
+            <h3 class="card-title h6 mb-1"><a href="movie-a-quiet-place.html">A Quiet Place</a></h3>
+            <p class="small text-muted mb-2">2018 | Horror</p>
+            <span class="badge rating-badge align-self-start mb-2">&#9733; 7.5/10</span>
+            <p class="small mb-0 clamp-3">A family must live in complete silence to hide from creatures that hunt by sound.</p>
+          </div>
+          <div class="card-footer bg-white border-0 pt-0 pb-3 card-actions">
+            <div class="d-flex gap-2 mb-2">
+              <a class="btn btn-heart btn-sm flex-fill" href="movie-a-quiet-place.html">Details</a>
+              <button type="button" class="btn btn-outline-heart btn-sm flex-fill btn-quick text-nowrap" data-slug="a-quiet-place">Preview</button>
+            </div>
+            <div class="d-flex gap-2">
+              <button type="button" class="btn btn-outline-heart btn-sm flex-fill toggle-fav text-nowrap" data-slug="a-quiet-place" aria-label="Favorite" aria-pressed="false">&hearts;<span class="d-none d-sm-inline"> Favorite</span></button>
+              <button type="button" class="btn btn-outline-heart btn-sm flex-fill toggle-watched text-nowrap" data-slug="a-quiet-place" aria-label="Watched" aria-pressed="false">&#10003;<span class="d-none d-sm-inline"> Watched</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+  <section class="genre-section mb-4" id="sec-drama" aria-labelledby="h-drama">
+    <h2 class="section-title" id="h-drama">Drama</h2>
+    <div class="row row-cols-2 row-cols-md-3 row-cols-lg-4 g-3">
+      <div class="col movie-col" data-title="the how to cheat in ms teams" data-genre="drama" data-year="1994">
+        <article class="card h-100 movie-card shadow-sm">
+          <a href="movie-the-how-to-cheat-in-ms-teams.html" class="ratio ratio-2x3"><img src="images/the-how-to-cheat-in-ms-teams.jpg" class="card-img-top" alt="Poster of The How to Cheat in MS Teams" loading="lazy"></a>
+          <div class="card-body d-flex flex-column">
+            <h3 class="card-title h6 mb-1"><a href="movie-the-how-to-cheat-in-ms-teams.html">The How to Cheat in MS Teams</a></h3>
+            <p class="small text-muted mb-2">1994 | Drama</p>
+            <span class="badge rating-badge align-self-start mb-2">&#9733; 10/10</span>
+            <p class="small mb-0 clamp-3">A student tries to cheat in MS Teams, but the teacher catches him and turns him into an AI.</p>
+          </div>
+          <div class="card-footer bg-white border-0 pt-0 pb-3 card-actions">
+            <div class="d-flex gap-2 mb-2">
+              <a class="btn btn-heart btn-sm flex-fill" href="movie-the-how-to-cheat-in-ms-teams.html">Details</a>
+              <button type="button" class="btn btn-outline-heart btn-sm flex-fill btn-quick text-nowrap" data-slug="the-how-to-cheat-in-ms-teams">Preview</button>
+            </div>
+            <div class="d-flex gap-2">
+              <button type="button" class="btn btn-outline-heart btn-sm flex-fill toggle-fav text-nowrap" data-slug="the-how-to-cheat-in-ms-teams" aria-label="Favorite" aria-pressed="false">&hearts;<span class="d-none d-sm-inline"> Favorite</span></button>
+              <button type="button" class="btn btn-outline-heart btn-sm flex-fill toggle-watched text-nowrap" data-slug="the-how-to-cheat-in-ms-teams" aria-label="Watched" aria-pressed="false">&#10003;<span class="d-none d-sm-inline"> Watched</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="col movie-col" data-title="forrest gump" data-genre="drama" data-year="1994">
+        <article class="card h-100 movie-card shadow-sm">
+          <a href="movie-forrest-gump.html" class="ratio ratio-2x3"><img src="images/forrest-gump.jpg" class="card-img-top" alt="Poster of Forrest Gump" loading="lazy"></a>
+          <div class="card-body d-flex flex-column">
+            <h3 class="card-title h6 mb-1"><a href="movie-forrest-gump.html">Forrest Gump</a></h3>
+            <p class="small text-muted mb-2">1994 | Drama</p>
+            <span class="badge rating-badge align-self-start mb-2">&#9733; 8.8/10</span>
+            <p class="small mb-0 clamp-3">Forrest, a kind-hearted man from Alabama, lives an extraordinary life and witnesses key moments in history while holding on to his love for a childhood friend.</p>
+          </div>
+          <div class="card-footer bg-white border-0 pt-0 pb-3 card-actions">
+            <div class="d-flex gap-2 mb-2">
+              <a class="btn btn-heart btn-sm flex-fill" href="movie-forrest-gump.html">Details</a>
+              <button type="button" class="btn btn-outline-heart btn-sm flex-fill btn-quick text-nowrap" data-slug="forrest-gump">Preview</button>
+            </div>
+            <div class="d-flex gap-2">
+              <button type="button" class="btn btn-outline-heart btn-sm flex-fill toggle-fav text-nowrap" data-slug="forrest-gump" aria-label="Favorite" aria-pressed="false">&hearts;<span class="d-none d-sm-inline"> Favorite</span></button>
+              <button type="button" class="btn btn-outline-heart btn-sm flex-fill toggle-watched text-nowrap" data-slug="forrest-gump" aria-label="Watched" aria-pressed="false">&#10003;<span class="d-none d-sm-inline"> Watched</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+</div>
+</main>
+
+<footer class="site-footer text-center">
+  <div class="container">
+    <p class="fw-semibold">&hearts; Heart Your Mobai &ndash; Project by Group BESTSACALL</p>
+    <p class="small">Johnpaul Maligad | Frix D. Ribo | Charles Vince V. Galedo</p>
+    <p><a href="#top">Back to top</a></p>
+  </div>
+</footer>
+<div class="modal fade" id="movieModal" tabindex="-1" aria-labelledby="qvHeading" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-lg modal-dialog-scrollable">
+    <div class="modal-content">
+      <div class="modal-header"><h2 class="modal-title h5" id="qvHeading">Quick view</h2>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button></div>
+      <div class="modal-body">
+        <div class="row g-3">
+          <div class="col-5 col-md-4"><img id="qvPoster" src="images/the-dark-knight.jpg" alt="" class="img-fluid rounded-3"></div>
+          <div class="col-7 col-md-8">
+            <h3 class="h4" id="qvTitle"></h3>
+            <p class="text-muted mb-2" id="qvMeta"></p>
+            <p class="mb-2"><span class="small text-muted">Good for:</span> <span id="qvMoods"></span></p>
+            <p id="qvSynopsis"></p>
+            <div class="d-flex flex-wrap gap-2">
+              <button type="button" class="btn btn-outline-heart btn-sm toggle-fav" data-slug="" aria-pressed="false">&hearts; Favorite</button>
+              <button type="button" class="btn btn-outline-heart btn-sm toggle-watched" data-slug="" aria-pressed="false">&#10003; Watched</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-outline-heart d-none" id="qvAgain">Pick another</button>
+        <a class="btn btn-heart" id="qvLink" href="#">View full details</a>
+        <button type="button" class="btn btn-secondary rounded-pill" data-bs-dismiss="modal">Close</button>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="toast-container position-fixed bottom-0 end-0 p-3">
+  <div id="appToast" class="toast align-items-center text-bg-dark border-0" role="status" aria-live="polite" aria-atomic="true">
+    <div class="d-flex"><div class="toast-body" id="toastMsg"></div>
+    <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Close"></button></div>
+  </div>
+</div>
+<script src="js/jquery.min.js"></script>
+<script src="js/bootstrap.bundle.min.js"></script>
+<script src="js/movies.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

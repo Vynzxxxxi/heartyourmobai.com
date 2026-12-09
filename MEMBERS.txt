@@ -1,0 +1,8 @@
+GROUP: BESTSACALL
+PROJECT: Heart Your Mobai (movie picker by genre and mood)
+COURSE: CIT16233Z - Applications Development and Emerging Technologies (Final Project)
+
+MEMBERS:
+1. Johnpaul Maligad
+2. Frix D. Ribo
+3. Charles Vince V. Galedo
